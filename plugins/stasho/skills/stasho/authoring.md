@@ -31,7 +31,7 @@ A diagram is boxes connected by arrows, placed by how they relate. It is not a g
 
 Interactive comes first. Motion is optional, and it earns its place only when it shows something a still picture cannot.
 
-- **Good uses:** a dot travelling along an arrow to show which way data flows; the steps of a sequence lighting up in order when the reader presses Play; a short, smooth change when a detail opens, so the eye follows where it went.
+- **Good uses:** the steps of a flow lighting up in order, or a dot running once along each arrow, when the reader presses Play; a short, smooth change when a detail opens, so the eye follows where it went.
 - **Never:** decoration that loops forever, motion that starts by itself and moves the layout, or a fact that only the animation carries. Everything the motion shows must also be written in the text.
 - **Respect "reduce motion".** Put every animation inside `@media (prefers-reduced-motion: no-preference) { ... }`, or stop it under `prefers-reduced-motion: reduce`. With motion off, the page must still make full sense.
 - **Keep it light.** CSS transitions and animations, or a few lines of script. One moving thing at a time, about a second or less per change, and a way to replay it.
