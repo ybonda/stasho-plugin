@@ -1,0 +1,15 @@
+{
+  "name": "stasho",
+  "version": "0.1.0",
+  "description": "One memory for all your AI apps: save whole pages, find them by words or meaning.",
+  "author": { "name": "Yuri Bondarenko", "url": "https://stasho.page" },
+  "homepage": "https://stasho.page",
+  "repository": "https://github.com/ybonda/stasho-plugin",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "notes", "search", "knowledge"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://stasho.page/docs/claude-code",
+  "supportUrl": "https://stasho.page/support",
+  "privacyPolicyUrl": "https://stasho.page/privacy",
+  "termsOfServiceUrl": "https://stasho.page/terms"
+}

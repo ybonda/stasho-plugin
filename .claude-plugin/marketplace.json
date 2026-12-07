@@ -1,0 +1,15 @@
+{
+  "name": "stasho",
+  "description": "Stasho for Claude Code: one memory for all your AI apps.",
+  "owner": {
+    "name": "Yuri Bondarenko",
+    "url": "https://stasho.page"
+  },
+  "plugins": [
+    {
+      "name": "stasho",
+      "source": "./plugins/stasho",
+      "description": "One memory for all your AI apps: save whole pages, find them by words or meaning."
+    }
+  ]
+}

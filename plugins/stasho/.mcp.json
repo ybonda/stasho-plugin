@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stasho": {
+      "type": "http",
+      "url": "https://stasho.page/mcp"
+    }
+  }
+}
