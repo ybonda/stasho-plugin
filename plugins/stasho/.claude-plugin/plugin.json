@@ -7,7 +7,7 @@
   "repository": "https://github.com/ybonda/stasho-plugin",
   "license": "MIT",
   "keywords": ["memory", "mcp", "notes", "search", "knowledge"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://stasho.page/docs/claude-code",
   "supportUrl": "https://stasho.page/support",
   "privacyPolicyUrl": "https://stasho.page/privacy",
