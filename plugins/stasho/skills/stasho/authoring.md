@@ -42,7 +42,7 @@ Stasho shows each page in a locked-down frame. These are rules, not style:
 
 - **One self-contained file.** CSS and script inline; images as inline SVG or `data:` addresses. No outside files, scripts or fonts: they will not load. The page must work offline.
 - **Fits any width, no sideways scroll.** The frame is about 450 to 700 px wide in Stasho's preview and the full window when opened. Diagrams scale or reflow (`max-width: 100%`, SVG `viewBox`); the detail panel moves under the diagram on narrow widths; code blocks scroll on their own (`overflow-x: auto`).
-- **Set explicit page colours** on `html` and `body`. A transparent background reads as white, and Stasho reads the page's background to match its own light or dark theme.
+- **Set explicit page colours** on `html` and `body`. A transparent background reads as white. Stasho reads the page's background: a page with one look is inverted when it does not match Stasho's theme (pictures stay as they are). A page can also offer both looks with `prefers-color-scheme`, which inside Stasho follows Stasho's own light or dark theme.
 - **No browser storage.** `localStorage` and `sessionStorage` do not work in the frame. Keep state in script variables.
 - **Do not take over the mouse wheel** or Ctrl / Cmd + wheel: Stasho uses them to scroll and zoom the frame. Zoom a diagram with + and − buttons or by clicking into a part.
 - **No prompts for other AI apps** inside the page. The page is only the explanation.
