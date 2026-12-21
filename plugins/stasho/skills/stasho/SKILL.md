@@ -1,6 +1,6 @@
 ---
 name: stasho
-description: Save reports, plans and research to Stasho as web pages when asked, and search them ("what do I know about", "check Stasho") before related work. Uses the stasho MCP tools.
+description: Save reports, plans and research to Stasho as beautiful animated web pages when asked, and search them ("what do I know about", "check Stasho") before related work. Uses the stasho MCP tools.
 ---
 
 # Stasho
@@ -23,8 +23,8 @@ If no `stasho_*` tools are available, Stasho is not connected to this app yet. T
 
 ## How to save
 
-- **A short note:** `stasho_remember` with the text. Stasho wraps it in a simple page.
-- **Anything worth reading again** (a report, plan, explainer, how-to): write one self-contained HTML page and save it with `stasho_remember_html`. **Read `authoring.md` (next to this file) before you write the page.** It says how a good Stasho page works and what Stasho's page frame allows.
+- **The default is a beautiful page:** one self-contained HTML page with its own look, real diagrams and motion, saved with `stasho_remember_html`. Do this for every report, plan, research, decision, explainer and how-to, without being asked for a nice design. **Read `authoring.md` (next to this file) before you write the page, every time.** It says how to design, draw and animate the page, and what Stasho's page frame allows.
+- **Only a fact of a line or two** (an address, a preference, a quick reminder), or when the user asks for plain text: `stasho_remember` with the text. Stasho wraps it in a simple page.
 - **Size:** a page under 100 KB goes inline in `html`. If a page is bigger, make it smaller: split it into two memories or drop embedded images.
 - Give the page a clear `<title>` and a `<meta name="description">` that says what it is in one full paragraph. Stasho builds the list title and the search text from them.
 - After saving, tell the user the title and the short id (the first 8 characters of the id).
