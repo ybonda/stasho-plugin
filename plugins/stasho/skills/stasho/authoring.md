@@ -15,7 +15,7 @@ Decide these four things before you write any HTML, from the topic itself (a tri
 3. **A signature visual:** the one thing the reader will remember, drawn in SVG or CSS for this topic. **Draw the thing itself when it has a shape:** a jar whose dough rises through the day, a route over a map, a house in cross-section, a night drawn as a clock. Use boxes and arrows when the topic really is a system or a process with no shape of its own. It sits on the first screen and is large.
 4. **Changing rhythm:** sections differ in shape. Mix a full-width band, a wide figure, two columns, a row of big numbers, a table, a quote. Two sections in a row do not use the same layout.
 
-**Easy on the eye:** plenty of empty space, one idea per screen, lines of about 60 to 75 characters, few borders and shadows. Every text has a contrast of at least 4.5 to 1 against what is right behind it, chart labels and text inside SVG included: dark text on light and mid-tone colours (orange, teal, yellow), white only on deep ones. Rich means well drawn, not crowded.
+**Easy on the eye:** plenty of empty space, one idea per screen, lines of about 60 to 75 characters, few borders and shadows. Every text clearly stands out from what is right behind it (at least the WCAG AA contrast level for normal text), chart labels and text inside SVG included: dark text on light and mid-tone colours (orange, teal, yellow), white only on deep ones. Rich means well drawn, not crowded.
 
 **Draw it instead of listing it.** Turn what the content already holds into a picture: numbers into bars or a line, dates into a timeline, steps into a flow, options into a comparison, parts into a map, before and after into two states side by side. Use only facts and numbers you really have; never invent data to fill a chart.
 
@@ -45,7 +45,7 @@ For a system or a process, a diagram is boxes connected by arrows, placed by how
 
 Motion makes the page feel alive and shows the reader where to look. Use at least these three kinds:
 
-1. **Entrance, once, by itself.** The first screen arrives in order: title, summary, then the main visual draws itself (lines draw, bars grow, numbers count up, boxes appear along the flow). It is finished within about 1.5 seconds. Further down, drawings and charts do the same, once, as they scroll into view. Text below the first screen is simply there: it never waits for a scroll or a script to appear.
+1. **Entrance, once, by itself.** The first screen arrives in order: title, summary, then the main visual draws itself (lines draw, bars grow, numbers count up, boxes appear along the flow). It is finished within about a second and a half. Further down, drawings and charts do the same, once, as they scroll into view. Text below the first screen is simply there: it never waits for a scroll or a script to appear.
 2. **Flow in the main visual.** Something travels along the main path: dots moving along the arrows (drawn under the boxes, so they never cover text), a dashed line marching, a pulse on the live part. It may start by itself and repeat, slow and quiet, with a small Pause button beside it. One such loop on a screen; the rest of the page is still while people read.
 3. **Response to the reader.** Hover, selection and opening a detail change smoothly (about 150 to 300 ms), so the eye follows what changed. A process with steps also gets a Play button that lights them up in order.
 
@@ -53,7 +53,7 @@ Make it smooth and safe:
 
 - Animate `transform`, `opacity` and SVG `stroke-dashoffset`, with an ease-out curve. Motion never moves text the reader is already reading, and never flashes.
 - **The page is complete without motion.** The normal styles show the finished state; only the animation starts from hidden or empty. If a script fails, or the page is printed, everything is still visible. Anything the motion shows is also written in the text.
-- **Respect "reduce motion".** Put every animation inside `@media (prefers-reduced-motion: no-preference) { ... }`, and check `matchMedia` for the same setting before a script animates anything.
+- **Respect "reduce motion".** Put every animation inside a media query that asks for `prefers-reduced-motion` with the value `no-preference`, and check the same setting before a script animates anything.
 
 ## Rules of Stasho's page frame
 
